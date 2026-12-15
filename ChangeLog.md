@@ -6,8 +6,24 @@
 [![Download WebSurge from Chocolatey](https://img.shields.io/chocolatey/dt/WestwindWebSurge.svg)](https://chocolatey.org/packages/WestwindWebSurge)
 [![Web Site](https://img.shields.io/badge/West_Wind_WebSurge-WebSite-blue.svg)](https://websurge.west-wind.com)
 
+### Version 3.1 
+
+<small>December 15th, 2026</small>
+
+* **Update to .NET 11**  
+Updated to the latest .NET version and runtime installer. .NET 11 provides a modest speed boost and due to improved async performance with the new async runtime.
+
+* **Major Performance Improvements**  
+Refactored the Http call engine to run in an even more distributed manner. This can improve throughput in very high load scenarios significantly while reducing resource usage. The bottleneck continues to be capturing the actual results from the Http tests and storing them for reporting at the end of a run.
+
+### Version 3.04
+<small>May 25th, 2026</small>
+
+* **Update Libraries and Dependencies**  
+Applied some critical updates for vulnerable package dependencies.
+
 ### Version 3.03
-<small>November 19, 2025</small>
+<small>November 15, 2025</small>
 
 * **Update to .NET 10.0**  
 Updated to the latest version of .NET 10 for overall runtime performance and memory usage improvements. While performance doesn't see much change in either UI or load testing, there's considerably less memory usage which allows for tests to return larger result sets.
